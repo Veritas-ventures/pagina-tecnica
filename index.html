@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VERITAS COMPUTING VENTURES S.L. · Página técnica</title>
+  <style>
+    :root {
+      --tinta: #16202a;
+      --tinta-suave: #455464;
+      --fondo: #f7f9fb;
+      --panel: #ffffff;
+      --borde: #d5dde5;
+      --acento: #164e63;
+      --acento-claro: #ecfeff;
+      --destacado: #0f5132;
+      --destacado-fondo: #e8f5ee;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--tinta);
+      background-color: var(--fondo);
+      line-height: 1.55;
+    }
+    header {
+      background-color: var(--panel);
+      border-bottom: 1px solid var(--borde);
+      padding: 2rem 1.25rem;
+    }
+    .contenedor {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .etiqueta {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--acento);
+      background: var(--acento-claro);
+      border: 1px solid #bae6fd;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      margin-bottom: 0.6rem;
+    }
+    h1 {
+      margin: 0 0 0.6rem 0;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    .subtitulo {
+      margin: 0;
+      color: var(--tinta-suave);
+      max-width: 78ch;
+    }
+    nav {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      font-size: 0.95rem;
+    }
+    nav a {
+      color: var(--acento);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover, nav a:focus {
+      text-decoration: underline;
+    }
+    main {
+      padding: 2rem 1.25rem 3rem 1.25rem;
+    }
+    section {
+      background: var(--panel);
+      border: 1px solid var(--borde);
+      border-radius: 6px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.35rem;
+      border-bottom: 1px solid var(--borde);
+      padding-bottom: 0.5rem;
+    }
+    h3 {
+      margin-top: 0;
+      font-size: 1.1rem;
+    }
+    .rejilla-productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .ficha {
+      border: 1px solid var(--borde);
+      border-radius: 6px;
+      padding: 1rem;
+      background: #fcfdfe;
+    }
+    .precio {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--acento);
+      margin: 0.35rem 0 0.65rem 0;
+    }
+    .nota-iva {
+      font-size: 0.9rem;
+      color: var(--tinta-suave);
+      margin-top: 0.9rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      font-size: 0.94rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.6rem 0.7rem;
+      border-bottom: 1px solid var(--borde);
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 600;
+    }
+    .controles-calc {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    .campo label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 0.3rem;
+    }
+    .campo input {
+      width: 100%;
+      padding: 0.5rem 0.6rem;
+      font-size: 1rem;
+      border: 1px solid var(--borde);
+      border-radius: 4px;
+    }
+    .botones-casos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .botones-casos button {
+      background: #f1f5f9;
+      color: var(--tinta);
+      border: 1px solid var(--borde);
+      border-radius: 4px;
+      padding: 0.45rem 0.75rem;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .botones-casos button:hover, .botones-casos button:focus {
+      background: #e2e8f0;
+    }
+    .resultado-calc {
+      background: var(--destacado-fondo);
+      border: 1px solid #b7dfc6;
+      color: var(--destacado);
+      padding: 1rem;
+      border-radius: 6px;
+      margin-top: 1rem;
+    }
+    .ecuacion {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88rem;
+      background: #f1f5f9;
+      padding: 0.65rem 0.8rem;
+      border-radius: 4px;
+      overflow-x: auto;
+    }
+    .estructura-caso {
+      border: 1px dashed var(--borde);
+      border-radius: 6px;
+      padding: 1rem;
+      background: #fafbfc;
+    }
+    footer {
+      border-top: 1px solid var(--borde);
+      padding: 1.25rem;
+      font-size: 0.88rem;
+      color: var(--tinta-suave);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="contenedor">
+      <span class="etiqueta">Documentación técnica y tarifas oficiales</span>
+      <h1>VERITAS COMPUTING VENTURES S.L.</h1>
+      <p class="subtitulo">
+        Síntesis documental verificada sobre fuentes científicas y normativas primarias y priorización computacional
+        preexperimental <em>in silico</em> con trazabilidad reproducible para equipos de I+D biotecnológica, química e industrial,
+        bajo confinamiento documental y cero reentrenamiento externo.
+      </p>
+      <nav aria-label="Secciones principales">
+        <a href="#productos">Productos y tarifas</a>
+        <a href="#calculadora">Calculadora Flex frente a Base+</a>
+        <a href="#casos">Casos</a>
+        <a href="#aviso-legal-privacidad">Aviso legal y privacidad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section id="productos" aria-labelledby="titulo-productos">
+      <h2 id="titulo-productos">Productos y tarifas (sin IVA)</h2>
+      <p>
+        Catálogo oficial de los cuatro productos de plataforma y proyectos acotados. Todos los precios se expresan en euros (EUR),
+        impuestos indirectos no incluidos (sin IVA).
+      </p>
+
+      <div class="rejilla-productos">
+        <article class="ficha">
+          <h3>VERITAS Flex</h3>
+          <p class="precio">Desde 200 EUR / ciclo</p>
+          <ul>
+            <li>Cuota fija anual: <strong>0 EUR/año</strong> (pago por uso).</li>
+            <li>Ciclo completo: <strong>200 EUR/ciclo</strong>.</li>
+            <li>Documento verificable: <strong>1.000 EUR/documento</strong>.</li>
+            <li>Consulta en el chat: <strong>20 EUR/consulta</strong>.</li>
+            <li>Paquetes cortos de evaluación pagada (sin renovación automática tácita):
+              <strong>1.900 EUR</strong> (3 ciclos, 1 documento y 15 consultas) o
+              <strong>2.500 EUR</strong> (5 ciclos, 1 documento y 25 consultas).
+            </li>
+          </ul>
+        </article>
+
+        <article class="ficha">
+          <h3>VERITAS Base+</h3>
+          <p class="precio">40.000 EUR / año</p>
+          <ul>
+            <li>Incluye <strong>100 ciclos completos</strong>, <strong>3 documentos</strong> y hasta <strong>1.000 consultas</strong> en el chat (valorados en 43.000 EUR a tarifa Flex; ahorro de 3.000 EUR al completar el cupo).</li>
+            <li>Exceso a partir del ciclo 101: <strong>150 EUR/ciclo</strong> (-25 %).</li>
+            <li>Exceso a partir del 4.º documento: <strong>600 EUR/documento</strong> (-40 %).</li>
+            <li>Exceso a partir de la consulta número 1.001: <strong>10 EUR/consulta</strong> (-50 %).</li>
+          </ul>
+        </article>
+
+        <article class="ficha">
+          <h3>VERITAS Proyecto</h3>
+          <p class="precio">Desde 15.000 EUR</p>
+          <ul>
+            <li>Encargo técnico acotado llave en mano por proyecto.</li>
+            <li>Orientado a equipos que requieren ejecución cerrada sin capacidad computacional dedicada propia o licitación menor de investigación.</li>
+          </ul>
+        </article>
+
+        <article class="ficha">
+          <h3>VERITAS Anual</h3>
+          <p class="precio">100.000 EUR / año</p>
+          <ul>
+            <li>Suscripción anual por proyecto para uso intensivo (orientativo por encima de 500 ciclos/año).</li>
+            <li>Más de 200 ciclos incluidos en bolsa anual (210 ciclos incluidos).</li>
+            <li>Exceso sobre bolsa incluida: <strong>95 EUR/ciclo</strong> adicional.</li>
+          </ul>
+        </article>
+      </div>
+
+      <table aria-label="Tabla comparativa de tarifas sin IVA">
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Cuota base (sin IVA)</th>
+            <th>Volumen incluido</th>
+            <th>Tarifas unitarias o de exceso (sin IVA)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>VERITAS Flex</strong></td>
+            <td>0 EUR/año</td>
+            <td>Pago por uso</td>
+            <td>200 EUR/ciclo · 1.000 EUR/documento · 20 EUR/consulta (Paquetes de evaluación: 1.900 EUR y 2.500 EUR)</td>
+          </tr>
+          <tr>
+            <td><strong>VERITAS Base+</strong></td>
+            <td>40.000 EUR/año</td>
+            <td>100 ciclos, 3 documentos y hasta 1.000 consultas</td>
+            <td>150 EUR/ciclo adicional · 600 EUR/documento adicional · 10 EUR/consulta adicional</td>
+          </tr>
+          <tr>
+            <td><strong>VERITAS Proyecto</strong></td>
+            <td>Desde 15.000 EUR/proyecto</td>
+            <td>Alcance cerrado según pliego técnico</td>
+            <td>Presupuesto cerrado llave en mano</td>
+          </tr>
+          <tr>
+            <td><strong>VERITAS Anual</strong></td>
+            <td>100.000 EUR/año por proyecto</td>
+            <td>Más de 200 ciclos (210 ciclos incluidos)</td>
+            <td>95 EUR/ciclo adicional</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="nota-iva">
+        Nota: todos los importes anteriores corresponden exclusivamente a tarifas directas sin IVA. Los entregables constituyen análisis documental y priorización computacional preexperimental no clínica.
+      </p>
+    </section>
+
+    <section id="calculadora" aria-labelledby="titulo-calculadora">
+      <h2 id="titulo-calculadora">Calculadora comparativa: VERITAS Flex frente a VERITAS Base+</h2>
+      <p>
+        Cálculo exacto anual sin IVA mediante las ecuaciones oficiales por tramos para un volumen anual de
+        <strong>C</strong> ciclos, <strong>D</strong> documentos y <strong>Q</strong> consultas:
+      </p>
+      <p class="ecuacion">
+        Coste_Flex(C, D, Q) = 200 × C + 1.000 × D + 20 × Q<br>
+        Coste_Base+(C, D, Q) = 40.000 + 150 × máx(0, C − 100) + 600 × máx(0, D − 3) + 10 × máx(0, Q − 1.000)
+      </p>
+
+      <div class="botones-casos" aria-label="Escenarios verificados de referencia">
+        <button type="button" data-c="500" data-d="0" data-q="0">
+          Escenario 1: 0 documentos y 0 consultas (empate en 500 ciclos)
+        </button>
+        <button type="button" data-c="240" data-d="3" data-q="500">
+          Escenario 2: 3 documentos y 500 consultas (empate en 240 ciclos)
+        </button>
+        <button type="button" data-c="85" data-d="3" data-q="1000">
+          Escenario 3: 3 documentos y 1.000 consultas (empate en 85 ciclos)
+        </button>
+      </div>
+
+      <div class="controles-calc">
+        <div class="campo">
+          <label for="entrada-ciclos">Ciclos completos al año (C)</label>
+          <input id="entrada-ciclos" type="number" min="0" max="100000" step="1" value="100">
+        </div>
+        <div class="campo">
+          <label for="entrada-documentos">Documentos al año (D)</label>
+          <input id="entrada-documentos" type="number" min="0" max="10000" step="1" value="3">
+        </div>
+        <div class="campo">
+          <label for="entrada-consultas">Consultas al año (Q)</label>
+          <input id="entrada-consultas" type="number" min="0" max="1000000" step="1" value="1000">
+        </div>
+      </div>
+
+      <table aria-label="Desglose del cálculo anual sin IVA">
+        <thead>
+          <tr>
+            <th>Magnitud</th>
+            <th>Importe / Valor</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Coste anual en <strong>VERITAS Flex</strong> (sin IVA)</td>
+            <td id="salida-flex">43.000 EUR</td>
+          </tr>
+          <tr>
+            <td>Coste anual en <strong>VERITAS Base+</strong> (sin IVA)</td>
+            <td id="salida-base">40.000 EUR</td>
+          </tr>
+          <tr>
+            <td>Diferencia anual (Flex − Base+)</td>
+            <td id="salida-diferencia">+3.000 EUR</td>
+          </tr>
+          <tr>
+            <td>Umbral exacto de empate (para estos D y Q)</td>
+            <td id="salida-umbral">85 ciclos/año (empate exacto; Base+ conviene estrictamente desde 86 ciclos/año)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div id="salida-recomendacion" class="resultado-calc" aria-live="polite">
+        Para 100 ciclos, 3 documentos y 1.000 consultas al año, VERITAS Base+ ahorra 3.000 EUR sin IVA frente a VERITAS Flex.
+      </div>
+    </section>
+
+    <section id="casos" aria-labelledby="titulo-casos">
+      <h2 id="titulo-casos">Casos</h2>
+      <p>
+        Estructura reservada para los dossieres técnicos reproducibles sobre fuentes públicas abiertas. No se publican cifras ni ejemplos simulados antes del cierre verificado de cada caso.
+      </p>
+      <div class="estructura-caso">
+        <h3>Plantilla estructural de cada caso reproducible</h3>
+        <dl>
+          <dt><strong>1. Identificador y ámbito técnico</strong></dt>
+          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
+          <dt><strong>2. Fuentes públicas primarias de entrada</strong></dt>
+          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
+          <dt><strong>3. Protocolo computacional y criterios de verificación</strong></dt>
+          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
+          <dt><strong>4. Resultados medidos y límites declarados</strong></dt>
+          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
+          <dt><strong>5. Registro de reproducibilidad</strong></dt>
+          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="aviso-legal-privacidad" aria-labelledby="titulo-aviso-legal">
+      <h2 id="titulo-aviso-legal">Aviso legal y privacidad</h2>
+      <p>Pendiente: lo redacta y lo revisa el titular</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      VERITAS COMPUTING VENTURES S.L. · Página estática autónoma sin rastreadores ni recursos de terceros.
+    </div>
+  </footer>
+
+  <script>
+    "use strict";
+
+    function costeFlex(c, d, q) {
+      return 200 * c + 1000 * d + 20 * q;
+    }
+
+    function costeBasePlus(c, d, q) {
+      return 40000 + 150 * Math.max(0, c - 100) + 600 * Math.max(0, d - 3) + 10 * Math.max(0, q - 1000);
+    }
+
+    function umbralEmpateCiclos(d, q) {
+      var flexDQ = 1000 * d + 20 * q;
+      var baseDQ = 40000 + 600 * Math.max(0, d - 3) + 10 * Math.max(0, q - 1000);
+      var dif = baseDQ - flexDQ;
+      if (dif <= 0) {
+        return 0;
+      }
+      if (dif <= 20000) {
+        return dif / 200;
+      }
+      return (dif - 15000) / 50;
+    }
+
+    function ciclosVentajaBasePlus(d, q) {
+      var flexCero = costeFlex(0, d, q);
+      var baseCero = costeBasePlus(0, d, q);
+      if (baseCero < flexCero) {
+        return 0;
+      }
+      var umbral = umbralEmpateCiclos(d, q);
+      return Math.floor(umbral) + 1;
+    }
+
+    function formatearEuros(valor) {
+      var entero = Math.round(valor * 100) / 100;
+      var partes = entero.toFixed(entero % 1 === 0 ? 0 : 2).split(".");
+      partes[0] = partes[0].replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+      return (partes.length > 1 ? partes[0] + "," + partes[1] : partes[0]) + " EUR";
+    }
+
+    function leerEnteroNoNegativo(elemento) {
+      var n = Number(elemento.value);
+      if (!Number.isFinite(n) || n < 0) {
+        return 0;
+      }
+      return Math.floor(n);
+    }
+
+    function actualizarCalculadora() {
+      var elC = document.getElementById("entrada-ciclos");
+      var elD = document.getElementById("entrada-documentos");
+      var elQ = document.getElementById("entrada-consultas");
+      if (!elC || !elD || !elQ) {
+        return;
+      }
+      var c = leerEnteroNoNegativo(elC);
+      var d = leerEnteroNoNegativo(elD);
+      var q = leerEnteroNoNegativo(elQ);
+
+      var totalFlex = costeFlex(c, d, q);
+      var totalBase = costeBasePlus(c, d, q);
+      var dif = totalFlex - totalBase;
+      var umbral = umbralEmpateCiclos(d, q);
+      var ventaja = ciclosVentajaBasePlus(d, q);
+
+      document.getElementById("salida-flex").textContent = formatearEuros(totalFlex);
+      document.getElementById("salida-base").textContent = formatearEuros(totalBase);
+
+      var signo = dif > 0 ? "+" : "";
+      document.getElementById("salida-diferencia").textContent = signo + formatearEuros(dif);
+
+      var textoUmbral;
+      if (ventaja === 0) {
+        textoUmbral = "0 ciclos/año (Base+ es más económico desde 0 ciclos/año)";
+      } else if (umbral % 1 === 0) {
+        textoUmbral = umbral + " ciclos/año (empate exacto; Base+ conviene estrictamente desde " + ventaja + " ciclos/año)";
+      } else {
+        textoUmbral = umbral.toFixed(2).replace(".", ",") + " ciclos/año (Base+ conviene estrictamente desde " + ventaja + " ciclos/año)";
+      }
+      document.getElementById("salida-umbral").textContent = textoUmbral;
+
+      var rec = document.getElementById("salida-recomendacion");
+      if (dif > 0) {
+        rec.textContent = "Para " + c + " ciclos, " + d + " documentos y " + q + " consultas al año, VERITAS Base+ ahorra " + formatearEuros(dif) + " sin IVA frente a VERITAS Flex.";
+      } else if (dif < 0) {
+        rec.textContent = "Para " + c + " ciclos, " + d + " documentos y " + q + " consultas al año, VERITAS Flex ahorra " + formatearEuros(-dif) + " sin IVA frente a VERITAS Base+.";
+      } else {
+        rec.textContent = "Empate exacto en " + formatearEuros(totalFlex) + " sin IVA entre VERITAS Flex y VERITAS Base+; Base+ conviene estrictamente a partir de " + ventaja + " ciclos/año.";
+      }
+    }
+
+    (function iniciar() {
+      if (typeof document === "undefined") {
+        return;
+      }
+      var entradas = ["entrada-ciclos", "entrada-documentos", "entrada-consultas"];
+      for (var i = 0; i < entradas.length; i++) {
+        var el = document.getElementById(entradas[i]);
+        if (el) {
+          el.addEventListener("input", actualizarCalculadora);
+        }
+      }
+      var botones = document.querySelectorAll(".botones-casos button");
+      for (var j = 0; j < botones.length; j++) {
+        botones[j].addEventListener("click", function (ev) {
+          var btn = ev.currentTarget;
+          document.getElementById("entrada-ciclos").value = btn.getAttribute("data-c");
+          document.getElementById("entrada-documentos").value = btn.getAttribute("data-d");
+          document.getElementById("entrada-consultas").value = btn.getAttribute("data-q");
+          actualizarCalculadora();
+        });
+      }
+      actualizarCalculadora();
+    })();
+  </script>
+</body>
+</html>
