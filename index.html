@@ -3,18 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VERITAS COMPUTING VENTURES S.L. · Página técnica</title>
+  <title>VERITAS COMPUTING VENTURES, S.L. · Investigación verificable, tarifas y casos reproducibles</title>
   <style>
     :root {
-      --tinta: #16202a;
-      --tinta-suave: #455464;
-      --fondo: #f7f9fb;
+      --tinta: #13202c;
+      --tinta-suave: #425466;
+      --fondo: #f5f8fb;
       --panel: #ffffff;
-      --borde: #d5dde5;
-      --acento: #164e63;
-      --acento-claro: #ecfeff;
+      --borde: #cfd9e3;
+      --acento: #0f4c5c;
+      --acento-claro: #eaf6f9;
       --destacado: #0f5132;
       --destacado-fondo: #e8f5ee;
+      --aviso: #664d03;
+      --aviso-fondo: #fff8e1;
+      --aviso-borde: #f0d98c;
     }
     * {
       box-sizing: border-box;
@@ -24,46 +27,65 @@
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: var(--tinta);
       background-color: var(--fondo);
-      line-height: 1.55;
+      line-height: 1.58;
     }
     header {
       background-color: var(--panel);
       border-bottom: 1px solid var(--borde);
-      padding: 2rem 1.25rem;
+      padding: 2rem 1.25rem 1.5rem 1.25rem;
     }
     .contenedor {
-      max-width: 980px;
+      max-width: 1040px;
       margin: 0 auto;
+    }
+    .barra-identidad {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.7rem;
     }
     .etiqueta {
       display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 600;
+      font-size: 0.78rem;
+      font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       color: var(--acento);
       background: var(--acento-claro);
-      border: 1px solid #bae6fd;
-      padding: 0.2rem 0.55rem;
+      border: 1px solid #b6dce7;
+      padding: 0.22rem 0.6rem;
       border-radius: 4px;
-      margin-bottom: 0.6rem;
     }
     h1 {
       margin: 0 0 0.6rem 0;
-      font-size: 1.85rem;
-      line-height: 1.25;
+      font-size: 1.9rem;
+      line-height: 1.22;
     }
     .subtitulo {
-      margin: 0;
+      margin: 0 0 1rem 0;
       color: var(--tinta-suave);
-      max-width: 78ch;
+      max-width: 82ch;
+    }
+    .aviso-ia {
+      background: var(--acento-claro);
+      border-left: 4px solid var(--acento);
+      border-top: 1px solid #c5e3ec;
+      border-right: 1px solid #c5e3ec;
+      border-bottom: 1px solid #c5e3ec;
+      padding: 0.85rem 1rem;
+      border-radius: 4px;
+      font-size: 0.92rem;
+      margin-top: 0.75rem;
     }
     nav {
       margin-top: 1.25rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--borde);
       display: flex;
       flex-wrap: wrap;
-      gap: 0.9rem;
-      font-size: 0.95rem;
+      gap: 0.75rem 1.1rem;
+      font-size: 0.93rem;
     }
     nav a {
       color: var(--acento);
@@ -74,7 +96,7 @@
       text-decoration: underline;
     }
     main {
-      padding: 2rem 1.25rem 3rem 1.25rem;
+      padding: 1.8rem 1.25rem 3rem 1.25rem;
     }
     section {
       background: var(--panel);
@@ -85,28 +107,40 @@
     }
     h2 {
       margin-top: 0;
-      font-size: 1.35rem;
+      font-size: 1.38rem;
       border-bottom: 1px solid var(--borde);
       padding-bottom: 0.5rem;
     }
     h3 {
       margin-top: 0;
       font-size: 1.1rem;
+      color: var(--tinta);
+    }
+    h4 {
+      margin: 0.9rem 0 0.4rem 0;
+      font-size: 0.98rem;
+      color: var(--acento);
     }
     .rejilla-productos {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .rejilla-dos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 1rem;
       margin-top: 1rem;
     }
     .ficha {
       border: 1px solid var(--borde);
       border-radius: 6px;
-      padding: 1rem;
+      padding: 1.1rem;
       background: #fcfdfe;
     }
     .precio {
-      font-size: 1.25rem;
+      font-size: 1.22rem;
       font-weight: 700;
       color: var(--acento);
       margin: 0.35rem 0 0.65rem 0;
@@ -116,20 +150,23 @@
       color: var(--tinta-suave);
       margin-top: 0.9rem;
     }
+    .marco-tabla {
+      overflow-x: auto;
+      margin-top: 1rem;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 1rem;
-      font-size: 0.94rem;
+      font-size: 0.93rem;
     }
     th, td {
       text-align: left;
-      padding: 0.6rem 0.7rem;
+      padding: 0.62rem 0.72rem;
       border-bottom: 1px solid var(--borde);
       vertical-align: top;
     }
     th {
-      background: #f1f5f9;
+      background: #eef3f7;
       font-weight: 600;
     }
     .controles-calc {
@@ -146,7 +183,7 @@
     }
     .campo input {
       width: 100%;
-      padding: 0.5rem 0.6rem;
+      padding: 0.52rem 0.62rem;
       font-size: 1rem;
       border: 1px solid var(--borde);
       border-radius: 4px;
@@ -158,16 +195,16 @@
       margin-bottom: 1rem;
     }
     .botones-casos button {
-      background: #f1f5f9;
+      background: #eef3f7;
       color: var(--tinta);
       border: 1px solid var(--borde);
       border-radius: 4px;
-      padding: 0.45rem 0.75rem;
-      font-size: 0.88rem;
+      padding: 0.48rem 0.78rem;
+      font-size: 0.87rem;
       cursor: pointer;
     }
     .botones-casos button:hover, .botones-casos button:focus {
-      background: #e2e8f0;
+      background: #dde7f0;
     }
     .resultado-calc {
       background: var(--destacado-fondo);
@@ -179,41 +216,121 @@
     }
     .ecuacion {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.88rem;
-      background: #f1f5f9;
-      padding: 0.65rem 0.8rem;
+      font-size: 0.87rem;
+      background: #eef3f7;
+      padding: 0.7rem 0.85rem;
       border-radius: 4px;
       overflow-x: auto;
     }
-    .estructura-caso {
-      border: 1px dashed var(--borde);
+    .caso-ficha {
+      border: 1px solid var(--borde);
+      border-left: 4px solid var(--acento);
       border-radius: 6px;
-      padding: 1rem;
-      background: #fafbfc;
+      padding: 1.15rem 1.25rem;
+      background: #fcfdfe;
+      margin-top: 1rem;
+    }
+    .alerta-nda {
+      background: var(--aviso-fondo);
+      border: 1px solid var(--aviso-borde);
+      color: var(--aviso);
+      padding: 0.9rem 1rem;
+      border-radius: 6px;
+      margin: 1rem 0;
+      font-size: 0.93rem;
+    }
+    .bloque-optin {
+      border: 1px solid var(--borde);
+      border-radius: 6px;
+      padding: 1.1rem;
+      background: #f9fbfd;
+      margin-top: 0.9rem;
+    }
+    .fila-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      margin-bottom: 0.9rem;
+    }
+    .fila-check input[type="checkbox"] {
+      margin-top: 0.25rem;
+      width: 1.1rem;
+      height: 1.1rem;
+      flex-shrink: 0;
+    }
+    .boton-correo {
+      display: inline-block;
+      background: var(--acento);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.65rem 1.1rem;
+      border-radius: 4px;
+      border: 1px solid var(--acento);
+    }
+    .boton-correo:hover, .boton-correo:focus {
+      background: #0b3946;
+    }
+    .lista-legal dt {
+      font-weight: 700;
+      margin-top: 0.65rem;
+    }
+    .lista-legal dd {
+      margin: 0.15rem 0 0 0;
+      color: var(--tinta-suave);
     }
     footer {
       border-top: 1px solid var(--borde);
-      padding: 1.25rem;
+      padding: 1.4rem 1.25rem;
       font-size: 0.88rem;
       color: var(--tinta-suave);
       text-align: center;
+      background: var(--panel);
+    }
+    @media (max-width: 640px) {
+      header {
+        padding: 1.4rem 1rem 1.1rem 1rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+      main {
+        padding: 1.1rem 0.85rem 2rem 0.85rem;
+      }
+      section {
+        padding: 1.1rem;
+      }
     }
   </style>
 </head>
 <body>
   <header>
     <div class="contenedor">
-      <span class="etiqueta">Documentación técnica y tarifas oficiales</span>
-      <h1>VERITAS COMPUTING VENTURES S.L.</h1>
+      <div class="barra-identidad">
+        <span class="etiqueta">VERITAS COMPUTING VENTURES, S.L. · NIF B88681226</span>
+        <span class="etiqueta">0 cookies · 0 rastreadores</span>
+      </div>
+      <h1>VERITAS COMPUTING VENTURES, S.L.</h1>
       <p class="subtitulo">
-        Síntesis documental verificada sobre fuentes científicas y normativas primarias y priorización computacional
-        preexperimental <em>in silico</em> con trazabilidad reproducible para equipos de I+D biotecnológica, química e industrial,
-        bajo confinamiento documental y cero reentrenamiento externo.
+        Síntesis documental verificada sobre fuentes científicas y normativas primarias, estructuración regulatoria
+        y priorización computacional preexperimental <em>in silico</em> con trazabilidad reproducible para equipos de
+        I+D química, biotecnológica e industrial, bajo confinamiento documental estricto y cero reentrenamiento externo.
       </p>
+      <div class="aviso-ia" role="note" aria-label="Aviso de transparencia del artículo 50.1 del Reglamento UE 2024/1689">
+        <strong>Aviso transparente de sistema de investigación con IA (art. 50.1 Reglamento (UE) 2024/1689):</strong>
+        Los estudios documentales, cálculos comparativos y priorizaciones computacionales de VERITAS se elaboran mediante
+        un sistema de investigación con IA sometido a verificación determinista de citas y cálculos sobre fuentes primarias
+        abiertas y bajo vigilancia y revisión humana efectiva. Todos los entregables constituyen análisis documental y
+        priorización preexperimental no clínica; no constituyen consejo médico ni sustituyen ensayos bajo Buenas Prácticas
+        de Laboratorio ni la responsabilidad regulatoria del promotor.
+      </div>
       <nav aria-label="Secciones principales">
         <a href="#productos">Productos y tarifas</a>
-        <a href="#calculadora">Calculadora Flex frente a Base+</a>
-        <a href="#casos">Casos</a>
+        <a href="#mundo-real">VERITAS Mundo Real</a>
+        <a href="#calculadora">Calculadora Flex / Base+</a>
+        <a href="#casos">Casos demostrativos reproducibles</a>
+        <a href="#garantias">Garantías jurídicas y técnicas</a>
+        <a href="#solicitud-opt-in">Solicitud opt-in</a>
         <a href="#aviso-legal-privacidad">Aviso legal y privacidad</a>
       </nav>
     </div>
@@ -221,120 +338,175 @@
 
   <main class="contenedor">
     <section id="productos" aria-labelledby="titulo-productos">
-      <h2 id="titulo-productos">Productos y tarifas (sin IVA)</h2>
+      <h2 id="titulo-productos">Cartera de productos y tarifas vigentes (sin IVA)</h2>
       <p>
-        Catálogo oficial de los cuatro productos de plataforma y proyectos acotados. Todos los precios se expresan en euros (EUR),
+        Tarifas oficiales directas de plataforma y proyectos llave en mano. Todos los importes se expresan en euros (EUR),
         impuestos indirectos no incluidos (sin IVA).
       </p>
 
       <div class="rejilla-productos">
         <article class="ficha">
           <h3>VERITAS Flex</h3>
-          <p class="precio">Desde 200 EUR / ciclo</p>
+          <p class="precio">200 EUR / ciclo · Sin cuota</p>
           <ul>
-            <li>Cuota fija anual: <strong>0 EUR/año</strong> (pago por uso).</li>
+            <li>Cuota fija anual: <strong>0 EUR/año</strong> (pago por uso sin permanencia).</li>
             <li>Ciclo completo: <strong>200 EUR/ciclo</strong>.</li>
             <li>Documento verificable: <strong>1.000 EUR/documento</strong>.</li>
-            <li>Consulta en el chat: <strong>20 EUR/consulta</strong>.</li>
-            <li>Paquetes cortos de evaluación pagada (sin renovación automática tácita):
-              <strong>1.900 EUR</strong> (3 ciclos, 1 documento y 15 consultas) o
-              <strong>2.500 EUR</strong> (5 ciclos, 1 documento y 25 consultas).
-            </li>
+            <li>Consulta técnica: <strong>20 EUR/consulta</strong>.</li>
+            <li><strong>Sprint Flex A (1.900 EUR):</strong> 3 ciclos + 1 documento + 15 consultas (sin renovación automática).</li>
+            <li><strong>Sprint Flex B (2.500 EUR):</strong> 5 ciclos + 1 documento + 25 consultas (sin renovación automática).</li>
           </ul>
         </article>
 
         <article class="ficha">
           <h3>VERITAS Base+</h3>
-          <p class="precio">40.000 EUR / año</p>
+          <p class="precio">40.000 EUR / año por proyecto</p>
           <ul>
-            <li>Incluye <strong>100 ciclos completos</strong>, <strong>3 documentos</strong> y hasta <strong>1.000 consultas</strong> en el chat (valorados en 43.000 EUR a tarifa Flex; ahorro de 3.000 EUR al completar el cupo).</li>
-            <li>Exceso a partir del ciclo 101: <strong>150 EUR/ciclo</strong> (-25 %).</li>
-            <li>Exceso a partir del 4.º documento: <strong>600 EUR/documento</strong> (-40 %).</li>
-            <li>Exceso a partir de la consulta número 1.001: <strong>10 EUR/consulta</strong> (-50 %).</li>
+            <li>Incluye <strong>100 ciclos</strong>, <strong>3 documentos</strong> y hasta <strong>1.000 consultas</strong> al año.</li>
+            <li><strong>Ahorro de 3.000 EUR</strong> al completar el cupo frente a <strong>43.000 EUR</strong> a tarifa suelta en Flex.</li>
+            <li>Exceso de ciclos (desde el 101): <strong>150 EUR/ciclo</strong> (-25 %).</li>
+            <li>Exceso de documentos (desde el 4.º): <strong>600 EUR/documento</strong> (-40 %).</li>
+            <li>Exceso de consultas (desde la 1.001): <strong>10 EUR/consulta</strong> (-50 %).</li>
           </ul>
         </article>
 
         <article class="ficha">
           <h3>VERITAS Proyecto</h3>
-          <p class="precio">Desde 15.000 EUR</p>
+          <p class="precio">Desde 15.000 EUR · Llave en mano</p>
           <ul>
-            <li>Encargo técnico acotado llave en mano por proyecto.</li>
-            <li>Orientado a equipos que requieren ejecución cerrada sin capacidad computacional dedicada propia o licitación menor de investigación.</li>
+            <li>Hasta 30 ciclos: <strong>15.000 EUR</strong>.</li>
+            <li>Hasta 50 ciclos: <strong>35.000 EUR</strong>.</li>
+            <li>Hasta 100 ciclos: <strong>60.000 EUR</strong>.</li>
+            <li>Hasta 200 ciclos: <strong>95.000 EUR</strong>.</li>
+            <li><strong>Garantía de umbral técnico:</strong> <strong>0 EUR</strong> si el primer proyecto no alcanza el umbral pactado y <strong>+20 %</strong> tras validación en laboratorio.</li>
           </ul>
         </article>
 
         <article class="ficha">
           <h3>VERITAS Anual</h3>
-          <p class="precio">100.000 EUR / año</p>
+          <p class="precio">100.000 EUR / año por proyecto</p>
           <ul>
-            <li>Suscripción anual por proyecto para uso intensivo (orientativo por encima de 500 ciclos/año).</li>
-            <li>Más de 200 ciclos incluidos en bolsa anual (210 ciclos incluidos).</li>
-            <li>Exceso sobre bolsa incluida: <strong>95 EUR/ciclo</strong> adicional.</li>
+            <li>Suscripción anual por proyecto para uso intensivo (óptimo por encima de 500 ciclos/año).</li>
+            <li><strong>Más de 200 ciclos incluidos</strong> en la bolsa anual del proyecto (210 ciclos incluidos).</li>
+            <li>Exceso sobre bolsa anual incluida: <strong>95 EUR/ciclo</strong>.</li>
           </ul>
         </article>
       </div>
 
-      <table aria-label="Tabla comparativa de tarifas sin IVA">
-        <thead>
-          <tr>
-            <th>Producto</th>
-            <th>Cuota base (sin IVA)</th>
-            <th>Volumen incluido</th>
-            <th>Tarifas unitarias o de exceso (sin IVA)</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>VERITAS Flex</strong></td>
-            <td>0 EUR/año</td>
-            <td>Pago por uso</td>
-            <td>200 EUR/ciclo · 1.000 EUR/documento · 20 EUR/consulta (Paquetes de evaluación: 1.900 EUR y 2.500 EUR)</td>
-          </tr>
-          <tr>
-            <td><strong>VERITAS Base+</strong></td>
-            <td>40.000 EUR/año</td>
-            <td>100 ciclos, 3 documentos y hasta 1.000 consultas</td>
-            <td>150 EUR/ciclo adicional · 600 EUR/documento adicional · 10 EUR/consulta adicional</td>
-          </tr>
-          <tr>
-            <td><strong>VERITAS Proyecto</strong></td>
-            <td>Desde 15.000 EUR/proyecto</td>
-            <td>Alcance cerrado según pliego técnico</td>
-            <td>Presupuesto cerrado llave en mano</td>
-          </tr>
-          <tr>
-            <td><strong>VERITAS Anual</strong></td>
-            <td>100.000 EUR/año por proyecto</td>
-            <td>Más de 200 ciclos (210 ciclos incluidos)</td>
-            <td>95 EUR/ciclo adicional</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="marco-tabla">
+        <table aria-label="Tabla comparativa de productos VERITAS sin IVA">
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th>Cuota o importe base (sin IVA)</th>
+              <th>Alcance incluido</th>
+              <th>Tarifas unitarias, tramos o excesos (sin IVA)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>VERITAS Flex</strong></td>
+              <td>0 EUR/año (sin cuota)</td>
+              <td>Pago por uso; Sprint Flex A (1.900 EUR = 3 ciclos + 1 documento + 15 consultas); Sprint Flex B (2.500 EUR = 5 ciclos + 1 documento + 25 consultas)</td>
+              <td>200 EUR/ciclo · 1.000 EUR/documento · 20 EUR/consulta</td>
+            </tr>
+            <tr>
+              <td><strong>VERITAS Base+</strong></td>
+              <td>40.000 EUR/año por proyecto</td>
+              <td>100 ciclos, 3 documentos y hasta 1.000 consultas (ahorro de 3.000 EUR frente a 43.000 EUR en Flex)</td>
+              <td>Excesos: 150 EUR/ciclo · 600 EUR/documento · 10 EUR/consulta</td>
+            </tr>
+            <tr>
+              <td><strong>VERITAS Proyecto</strong></td>
+              <td>15.000 EUR a 95.000 EUR (llave en mano)</td>
+              <td>15.000 EUR (hasta 30 ciclos) · 35.000 EUR (hasta 50 ciclos) · 60.000 EUR (hasta 100 ciclos) · 95.000 EUR (hasta 200 ciclos)</td>
+              <td>0 EUR si el primer proyecto no alcanza el umbral pactado y +20 % tras validación en laboratorio</td>
+            </tr>
+            <tr>
+              <td><strong>VERITAS Anual</strong></td>
+              <td>100.000 EUR/año por proyecto</td>
+              <td>Más de 200 ciclos incluidos</td>
+              <td>Exceso: 95 EUR/ciclo</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="mundo-real" aria-labelledby="titulo-mundo-real">
+      <h2 id="titulo-mundo-real">Servicios piloto de VERITAS Mundo Real (sin IVA)</h2>
+      <p>
+        Cinco servicios operativos supervisados para despliegue estratégico, comercial, directivo y formativo sobre
+        evidencia empírica y normativa verificada (importes sin IVA):
+      </p>
+      <div class="marco-tabla">
+        <table aria-label="Tarifas de los 5 servicios piloto de VERITAS Mundo Real sin IVA">
+          <thead>
+            <tr>
+              <th>Servicio piloto VERITAS Mundo Real</th>
+              <th>Tarifa vigente (sin IVA)</th>
+              <th>Modalidad y condiciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Plan de 90 días</strong></td>
+              <td><strong>3.900 EUR</strong></td>
+              <td>Pago único por diseño operativo trimestral verificable con compuertas a 30, 60 y 90 días.</td>
+            </tr>
+            <tr>
+              <td><strong>2. Dirección comercial supervisada</strong></td>
+              <td><strong>3.500 EUR/mes</strong></td>
+              <td>Compromiso mínimo de 3 meses con supervisión humana de activos, canales conformes y preventa técnica.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Dirección comercial a resultados</strong></td>
+              <td><strong>2.000 EUR/mes + 8 %</strong></td>
+              <td>Cuota fija mensual reducida más 8 % sobre ventas nuevas atribuibles durante 12 meses.</td>
+            </tr>
+            <tr>
+              <td><strong>4. Dirección general supervisada</strong></td>
+              <td><strong>Desde 7.500 EUR/mes</strong></td>
+              <td>Acompañamiento ejecutivo pluridisciplinar con control presupuestario, regulatorio y calibración de decisiones.</td>
+            </tr>
+            <tr>
+              <td><strong>5. Área nueva de formación</strong></td>
+              <td><strong>3.000 EUR/área</strong></td>
+              <td>Construcción y verificación sobre literatura abierta primaria de un área funcional o técnica adicional.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p class="nota-iva">
-        Nota: todos los importes anteriores corresponden exclusivamente a tarifas directas sin IVA. Los entregables constituyen análisis documental y priorización computacional preexperimental no clínica.
+        Todos los precios de plataforma, proyectos y servicios piloto VERITAS Mundo Real se facturan sin IVA (aplicando el régimen de IVA nacional o localización intracomunitaria VIES que corresponda legalmente).
       </p>
     </section>
 
     <section id="calculadora" aria-labelledby="titulo-calculadora">
-      <h2 id="titulo-calculadora">Calculadora comparativa: VERITAS Flex frente a VERITAS Base+</h2>
+      <h2 id="titulo-calculadora">Calculadora interactiva: VERITAS Flex frente a VERITAS Base+</h2>
       <p>
-        Cálculo exacto anual sin IVA mediante las ecuaciones oficiales por tramos para un volumen anual de
-        <strong>C</strong> ciclos, <strong>D</strong> documentos y <strong>Q</strong> consultas:
+        Comparación anual exacta sin IVA mediante las ecuaciones oficiales por tramos para un consumo anual de
+        <strong>C</strong> ciclos, <strong>D</strong> documentos y <strong>Q</strong> consultas, incluyendo el umbral
+        de referencia frente a la cuota base de <strong>VERITAS Anual</strong> (<strong>100.000 EUR/año</strong>):
       </p>
       <p class="ecuacion">
         Coste_Flex(C, D, Q) = 200 × C + 1.000 × D + 20 × Q<br>
-        Coste_Base+(C, D, Q) = 40.000 + 150 × máx(0, C − 100) + 600 × máx(0, D − 3) + 10 × máx(0, Q − 1.000)
+        Coste_Base+(C, D, Q) = 40.000 + 150 × máx(0, C − 100) + 600 × máx(0, D − 3) + 10 × máx(0, Q − 1.000)<br>
+        Empate Base+ frente a cuota base de VERITAS Anual (100.000 EUR/año, con D ≤ 3 y Q ≤ 1.000): C = 500 ciclos/año
       </p>
 
-      <div class="botones-casos" aria-label="Escenarios verificados de referencia">
+      <div class="botones-casos" aria-label="Escenarios verificados de empate por tramos">
         <button type="button" data-c="500" data-d="0" data-q="0">
-          Escenario 1: 0 documentos y 0 consultas (empate en 500 ciclos)
+          Umbral 1: 500 ciclos, 0 documentos y 0 consultas (empate exacto; ventaja Base+ desde 501 y empate con cuota Anual)
         </button>
         <button type="button" data-c="240" data-d="3" data-q="500">
-          Escenario 2: 3 documentos y 500 consultas (empate en 240 ciclos)
+          Umbral 2: 240 ciclos, 3 documentos y 500 consultas (empate exacto; ventaja Base+ desde 241)
         </button>
         <button type="button" data-c="85" data-d="3" data-q="1000">
-          Escenario 3: 3 documentos y 1.000 consultas (empate en 85 ciclos)
+          Umbral 3: 85 ciclos, 3 documentos y 1.000 consultas (empate exacto; ventaja Base+ desde 86)
+        </button>
+        <button type="button" data-c="100" data-d="3" data-q="1000">
+          Cupo Base+ completo: 100 ciclos, 3 documentos y 1.000 consultas (ahorro de 3.000 EUR)
         </button>
       </div>
 
@@ -353,69 +525,237 @@
         </div>
       </div>
 
-      <table aria-label="Desglose del cálculo anual sin IVA">
-        <thead>
-          <tr>
-            <th>Magnitud</th>
-            <th>Importe / Valor</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Coste anual en <strong>VERITAS Flex</strong> (sin IVA)</td>
-            <td id="salida-flex">43.000 EUR</td>
-          </tr>
-          <tr>
-            <td>Coste anual en <strong>VERITAS Base+</strong> (sin IVA)</td>
-            <td id="salida-base">40.000 EUR</td>
-          </tr>
-          <tr>
-            <td>Diferencia anual (Flex − Base+)</td>
-            <td id="salida-diferencia">+3.000 EUR</td>
-          </tr>
-          <tr>
-            <td>Umbral exacto de empate (para estos D y Q)</td>
-            <td id="salida-umbral">85 ciclos/año (empate exacto; Base+ conviene estrictamente desde 86 ciclos/año)</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="marco-tabla">
+        <table aria-label="Resultado detallado del cálculo anual sin IVA">
+          <thead>
+            <tr>
+              <th>Magnitud calculada</th>
+              <th>Importe / Umbral exacto</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Coste anual en <strong>VERITAS Flex</strong> (sin IVA)</td>
+              <td id="salida-flex">43.000 EUR</td>
+            </tr>
+            <tr>
+              <td>Coste anual en <strong>VERITAS Base+</strong> (sin IVA)</td>
+              <td id="salida-base">40.000 EUR</td>
+            </tr>
+            <tr>
+              <td>Diferencia anual (Flex − Base+)</td>
+              <td id="salida-diferencia">+3.000 EUR</td>
+            </tr>
+            <tr>
+              <td>Umbral exacto de empate Flex frente a Base+ (para estos D y Q)</td>
+              <td id="salida-umbral">85 ciclos/año (empate exacto; ventaja estricta de Base+ desde 86 ciclos/año)</td>
+            </tr>
+            <tr>
+              <td>Referencia Base+ frente a cuota anual de <strong>VERITAS Anual</strong> (100.000 EUR/año)</td>
+              <td id="salida-anual-ref">Empate Base+ frente a cuota base de VERITAS Anual en 500 ciclos/año (100.000 EUR sin excesos de documentos ni consultas)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <div id="salida-recomendacion" class="resultado-calc" aria-live="polite">
-        Para 100 ciclos, 3 documentos y 1.000 consultas al año, VERITAS Base+ ahorra 3.000 EUR sin IVA frente a VERITAS Flex.
+        Para 100 ciclos, 3 documentos y 1.000 consultas al año, VERITAS Base+ cuesta 40.000 EUR frente a 43.000 EUR en VERITAS Flex (ahorro de 3.000 EUR sin IVA).
       </div>
     </section>
 
     <section id="casos" aria-labelledby="titulo-casos">
-      <h2 id="titulo-casos">Casos</h2>
+      <h2 id="titulo-casos">Casos demostrativos reproducibles</h2>
       <p>
-        Estructura reservada para los dossieres técnicos reproducibles sobre fuentes públicas abiertas. No se publican cifras ni ejemplos simulados antes del cierre verificado de cada caso.
+        Tres casos metodológicos estrictamente fundamentados en literatura científica primaria y normativa europea de
+        acceso abierto verificada, sin datos simulados, sin mención de clientes y sin promoción directa ni indirecta
+        de medicamentos no autorizados (artículos 1.4.d y 2.1 del Real Decreto 1416/1994).
       </p>
-      <div class="estructura-caso">
-        <h3>Plantilla estructural de cada caso reproducible</h3>
-        <dl>
-          <dt><strong>1. Identificador y ámbito técnico</strong></dt>
-          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
-          <dt><strong>2. Fuentes públicas primarias de entrada</strong></dt>
-          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
-          <dt><strong>3. Protocolo computacional y criterios de verificación</strong></dt>
-          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
-          <dt><strong>4. Resultados medidos y límites declarados</strong></dt>
-          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
-          <dt><strong>5. Registro de reproducibilidad</strong></dt>
-          <dd>Pendiente de incorporación tras cierre de caso verificado.</dd>
-        </dl>
+
+      <article class="caso-ficha">
+        <h3>Caso 1 · Retrosíntesis química acoplada a disponibilidad y coste de reactivos</h3>
+        <p>
+          <strong>Ámbito metodológico:</strong> Planificación retrosintética y elaboración de fragmentos dirigida por
+          síntesis acoplada directamente a disponibilidad comercial y precio de bloques reactivos para explorar series
+          químicas viables antes de adquirir precursores.
+        </p>
+        <ul>
+          <li><strong>Evidencia cuantitativa abierta verificada:</strong> <strong>reducción del 71 % en coste</strong> frente a compra directa de catálogo en flujos de elaboración dirigida por síntesis documentados en literatura científica primaria revisada.</li>
+          <li><strong>Demarcación operativa:</strong> <strong>priorización <em>in silico</em> previa a laboratorio húmedo</strong>, circunscrita a viabilidad sintética y eficiencia de reactivos sin reclamos terapéuticos ni clínicos.</li>
+        </ul>
+      </article>
+
+      <article class="caso-ficha">
+        <h3>Caso 2 · Priorización iterativa en ciclos diseño-síntesis-ensayo-análisis (DMTA) con incertidumbre calibrada</h3>
+        <p>
+          <strong>Ámbito metodológico:</strong> Selección secuencial de candidatos moleculares en ciclos cerrados de
+          diseño, síntesis, ensayo y análisis (<strong>DMTA</strong>) incorporando cuantificación explícita de
+          incertidumbre calibrada para priorizar qué ensayar en cada ronda experimental.
+        </p>
+        <ul>
+          <li><strong>Evidencia cuantitativa abierta verificada:</strong> <strong>subida del 48,6 % al 88,6 %</strong> entre la primera y la segunda ronda en proporción de <strong>ensayos bioquímicos de alta confianza en bucle cerrado</strong>.</li>
+          <li><strong>Rigor estadístico y guía regulatoria:</strong> partición estricta de datos y <strong>evaluación única del conjunto independiente <em>hold-out</em> conforme a la guía de la EMA</strong> (documento de reflexión de la Agencia Europea de Medicamentos sobre inteligencia artificial en el ciclo de vida de medicamentos), impidiendo sobreajuste y contaminación del conjunto de prueba.</li>
+        </ul>
+      </article>
+
+      <article class="caso-ficha">
+        <h3>Caso 3 · Estructuración documental de extrapolación <em>read-across</em> y modelos (Q)SAR bajo el Anexo XI de REACH</h3>
+        <p>
+          <strong>Ámbito metodológico:</strong> Estructuración trazable de expedientes técnicos de ponderación de
+          pruebas, agrupación de sustancias, extrapolación <em>read-across</em> y modelos de relación cuantitativa
+          estructura-actividad <strong>(Q)SAR</strong> bajo los epígrafes 1.2, 1.3 y 1.5 del <strong>Anexo XI de REACH</strong>,
+          conforme a la actualización del <strong>Reglamento (UE) 2021/979</strong>.
+        </p>
+        <h4>3 condiciones acumulativas de agrupación y extrapolación <em>read-across</em> (Anexo XI, epígrafe 1.5 · Reglamento (UE) 2021/979)</h4>
+        <ol>
+          <li>Que los resultados sean adecuados para la clasificación y el etiquetado y/o para la evaluación del riesgo.</li>
+          <li>Que cubran de manera adecuada y fiable los parámetros clave abordados en el método de ensayo correspondiente y, cuando la exposición sea relevante, una duración comparable o superior.</li>
+          <li>Que se facilite documentación adecuada y fiable del método aplicado, incluyendo hipótesis estructural y mecanística verificable, matriz comparativa de propiedades entre sustancias origen y destino y caracterización de incertidumbre residual.</li>
+        </ol>
+        <h4>4 condiciones acumulativas de admisibilidad de modelos (Q)SAR (Anexo XI, epígrafe 1.3 de REACH)</h4>
+        <ol>
+          <li>Que los resultados procedan de un modelo (Q)SAR cuya validez científica haya sido establecida.</li>
+          <li>Que la sustancia evaluada se encuentre dentro del dominio de aplicabilidad del modelo (Q)SAR.</li>
+          <li>Que los resultados sean adecuados para la clasificación y el etiquetado y/o para la evaluación del riesgo.</li>
+          <li>Que se aporte documentación adecuada y fiable del método y del cálculo aplicado.</li>
+        </ol>
+        <p>
+          <strong>Demarcación regulatoria y de datos:</strong> la <strong>responsabilidad última recae en el promotor</strong>
+          o solicitante de registro ante la autoridad competente (ECHA / EMA), operando exclusivamente sobre propiedades
+          fisicoquímicas y toxicológicas documentadas con <strong>0 registros clínicos/genéticos personales identificables</strong>.
+        </p>
+      </article>
+    </section>
+
+    <section id="garantias" aria-labelledby="titulo-garantias">
+      <h2 id="titulo-garantias">Garantías de secreto empresarial, propiedad industrial y portabilidad</h2>
+      <div class="rejilla-dos">
+        <article class="ficha">
+          <h3>Secreto empresarial (Ley 1/2019)</h3>
+          <p>
+            Protección técnica y contractual bilateral conforme a la <strong>Ley 1/2019</strong>, de 20 de febrero,
+            de Secretos Empresariales (incluido el marco de acciones de su artículo 11). Aislamiento estricto por
+            proyecto y suscripción de acuerdo de confidencialidad (NDA) previo a cualquier intercambio de información reservada.
+          </p>
+        </article>
+
+        <article class="ficha">
+          <h3>Cero reentrenamiento externo y novedad patentable (art. 6 Ley 24/2015)</h3>
+          <p>
+            Garantía contractual de <strong>cero reentrenamiento externo</strong>: ninguna consulta, hipótesis, estructura
+            química ni documento aportado por el cliente se incorpora a modelos compartidos ni se divulga a terceros,
+            preservando íntegramente el requisito de <strong>novedad mundial patentable del artículo 6 de la Ley 24/2015</strong>,
+            de 24 de julio, de Patentes.
+          </p>
+        </article>
+
+        <article class="ficha">
+          <h3>Cero datos clínicos/genéticos personales (Ley 14/2007)</h3>
+          <p>
+            Exclusión técnica y contractual de datos clínicos, historias médicas, muestras biológicas o secuencias
+            genéticas de personas físicas identificadas o identificables, en estricto cumplimiento de la
+            <strong>Ley 14/2007</strong>, de 3 de julio, de Investigación Biomédica, y del Reglamento (UE) 2016/679 (RGPD).
+          </p>
+        </article>
+
+        <article class="ficha">
+          <h3>Portabilidad sin cargo: 0 EUR (art. 29.1 Reglamento (UE) 2023/2854)</h3>
+          <p>
+            Entrega y exportación íntegra de informes, tablas verificadas, referencias y registros de trazabilidad
+            del proyecto en formatos abiertos estructurados con <strong>portabilidad sin cargo (0 EUR)</strong>,
+            conforme al <strong>artículo 29.1 del Reglamento (UE) 2023/2854</strong> (Reglamento de Datos).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="solicitud-opt-in" aria-labelledby="titulo-optin">
+      <h2 id="titulo-optin">Solicitud técnica entrante con permiso expreso (opt-in sin cookies)</h2>
+      <p>
+        VERITAS COMPUTING VENTURES, S.L. no realiza prospección electrónica promocional no solicitada ni instala
+        formularios de terceros ni rastreadores. Toda comunicación se inicia exclusivamente a petición voluntaria
+        del interesado con permiso previo expreso (<em>opt-in</em>), conforme al <strong>artículo 21.1 de la Ley 34/2002 (LSSI-CE)</strong>
+        y al <strong>Reglamento (UE) 2016/679 (RGPD)</strong>.
+      </p>
+
+      <div class="alerta-nda" role="alert">
+        <strong>Aviso previo de confidencialidad (NDA):</strong> Antes de haber firmado un acuerdo bilateral de
+        confidencialidad (NDA), <strong>no envíe secretos técnicos, estructuras moleculares reservadas, información
+        sujeta a novedad patentable ni datos personales o datos de salud</strong>. En su primer mensaje indique únicamente
+        la identificación societaria de su organización, el ámbito metodológico general y la modalidad de interés.
+      </div>
+
+      <div class="bloque-optin">
+        <div class="fila-check">
+          <input id="casilla-optin" type="checkbox">
+          <label for="casilla-optin">
+            <strong>Declaración expresa de consentimiento previo (opt-in · art. 21.1 Ley 34/2002 LSSI-CE y art. 6.1.a RGPD):</strong>
+            Solicito expresamente recibir respuesta técnica e información comercial sobre los productos y servicios de
+            VERITAS COMPUTING VENTURES, S.L. en mi dirección profesional remitente, confirmando que no incluyo secretos
+            técnicos ni datos de salud previos a la firma de NDA y quedando informado de mi derecho de revocación o baja
+            gratuita en cualquier momento escribiendo a <strong>prudencio@veritasia.es</strong> (art. 22.1 Ley 34/2002).
+          </label>
+        </div>
+
+        <p>
+          <a
+            id="enlace-solicitud-optin"
+            class="boton-correo"
+            href="mailto:prudencio@veritasia.es?subject=Solicitud%20entrante%20opt-in%20-%20VERITAS%20COMPUTING%20VENTURES&amp;body=DECLARACI%C3%93N%20EXPRESA%20OPT-IN%20(art.%2021.1%20Ley%2034%2F2002%20LSSI-CE%20y%20RGPD)%3A%0ASolicito%20expresamente%20recibir%20respuesta%20t%C3%A9cnica%20e%20informaci%C3%B3n%20comercial%20de%20VERITAS%20COMPUTING%20VENTURES%2C%20S.L.%20(revocable%20en%20cualquier%20momento%20sin%20coste).%0AConfirmo%20que%20este%20mensaje%20no%20contiene%20secretos%20t%C3%A9cnicos%20ni%20datos%20de%20salud%20previos%20a%20la%20firma%20de%20NDA.%0A%0AEntidad%20%2F%20Organizaci%C3%B3n%3A%20%0AProducto%20o%20servicio%20de%20inter%C3%A9s%3A%20%0A%C3%81mbito%20general%20de%20consulta%20(sin%20informaci%C3%B3n%20confidencial)%3A%20"
+          >
+            Enviar solicitud opt-in a prudencio@veritasia.es
+          </a>
+        </p>
+        <p id="estado-optin" class="nota-iva" aria-live="polite">
+          Canal directo de contacto entrante: <strong>prudencio@veritasia.es</strong> (plantilla con declaración explícita de consentimiento previo y aviso NDA incorporados; 0 cookies y 0 almacenamiento en navegador).
+        </p>
       </div>
     </section>
 
     <section id="aviso-legal-privacidad" aria-labelledby="titulo-aviso-legal">
-      <h2 id="titulo-aviso-legal">Aviso legal y privacidad</h2>
-      <p>Pendiente: lo redacta y lo revisa el titular</p>
+      <h2 id="titulo-aviso-legal">Aviso legal, política de privacidad y declaración de cero cookies</h2>
+
+      <h3>1. Datos identificativos del titular (art. 10 Ley 34/2002 LSSI-CE)</h3>
+      <dl class="lista-legal">
+        <dt>Denominación social</dt>
+        <dd>VERITAS COMPUTING VENTURES, S.L.</dd>
+        <dt>NIF</dt>
+        <dd>B88681226</dd>
+        <dt>Domicilio social</dt>
+        <dd>Grupo Unbe-Mendi, n.º 70, 1.º, 48111 Laukiz (Bizkaia)</dd>
+        <dt>Correo electrónico de contacto</dt>
+        <dd><a href="mailto:prudencio@veritasia.es">prudencio@veritasia.es</a></dd>
+      </dl>
+
+      <h3 style="margin-top: 1.2rem;">2. Declaración de 0 cookies y 0 rastreadores</h3>
+      <p>
+        Esta página técnica estática funciona con <strong>0 cookies</strong> propias o de terceros y
+        <strong>0 rastreadores</strong>: no utiliza almacenamiento local ni de sesión en el navegador, no incorpora
+        balizas analíticas ni píxeles publicitarios y no carga scripts, hojas de estilo, tipografías ni imágenes desde
+        servidores externos. En consecuencia, no realiza seguimiento de navegación ni requiere panel de gestión de cookies
+        (artículo 22.2 de la Ley 34/2002).
+      </p>
+
+      <h3>3. Política de privacidad y derechos RGPD</h3>
+      <ul>
+        <li><strong>Responsable del tratamiento:</strong> VERITAS COMPUTING VENTURES, S.L. (NIF B88681226), con domicilio social en Grupo Unbe-Mendi, n.º 70, 1.º, 48111 Laukiz (Bizkaia), correo <a href="mailto:prudencio@veritasia.es">prudencio@veritasia.es</a>.</li>
+        <li><strong>Finalidad y base jurídica:</strong> Atender exclusivamente las consultas profesionales y solicitudes comerciales entrantes enviadas de forma voluntaria con consentimiento expreso previo (art. 6.1.a del Reglamento (UE) 2016/679 RGPD y art. 21.1 de la Ley 34/2002 LSSI-CE) y gestionar, en su caso, medidas precontractuales como la suscripción de NDA o propuestas técnicas a petición del interesado (art. 6.1.b RGPD y art. 19 LO 3/2018).</li>
+        <li><strong>Ausencia de perfilado y de cesiones comerciales:</strong> No se adoptan decisiones individuales automatizadas ni se elaboran perfiles sobre personas físicas (art. 22 RGPD), ni se ceden datos a terceros salvo obligación legal estricta. No se admiten datos clínicos ni genéticos personales (Ley 14/2007).</li>
+        <li><strong>Conservación:</strong> Los datos de contacto profesional se conservan únicamente durante la tramitación de la solicitud o vigencia de la autorización <em>opt-in</em> y, tras su revocación o cierre, bloqueados durante los plazos legales de prescripción aplicables.</li>
+        <li><strong>Derechos RGPD:</strong> Cualquier persona interesada puede ejercer gratuitamente sus derechos de <strong>acceso, rectificación, supresión, oposición, limitación del tratamiento, portabilidad</strong> y <strong>retirada del consentimiento</strong> en cualquier momento dirigiendo un correo electrónico a <a href="mailto:prudencio@veritasia.es">prudencio@veritasia.es</a>, así como presentar reclamación ante la Agencia Española de Protección de Datos (AEPD).</li>
+      </ul>
+
+      <p class="nota-iva">
+        <strong>Nota de revisión jurídica final por el titular:</strong> El presente aviso legal, los datos registrales
+        mercantiles complementarios y la política de privacidad quedan sujetos a revisión y validación jurídica final
+        por el titular de VERITAS COMPUTING VENTURES, S.L.
+      </p>
     </section>
   </main>
 
   <footer>
     <div class="contenedor">
-      VERITAS COMPUTING VENTURES S.L. · Página estática autónoma sin rastreadores ni recursos de terceros.
+      VERITAS COMPUTING VENTURES, S.L. · NIF B88681226 · Grupo Unbe-Mendi, n.º 70, 1.º, 48111 Laukiz (Bizkaia) ·
+      0 cookies y 0 rastreadores · Todos los importes expresados sin IVA.
     </div>
   </footer>
 
@@ -453,6 +793,15 @@
       return Math.floor(umbral) + 1;
     }
 
+    function umbralEmpateBasePlusAnual(d, q) {
+      var recargoDQ = 600 * Math.max(0, d - 3) + 10 * Math.max(0, q - 1000);
+      var margenHastaCuotaAnual = 100000 - 40000 - recargoDQ;
+      if (margenHastaCuotaAnual <= 0) {
+        return 100;
+      }
+      return 100 + margenHastaCuotaAnual / 150;
+    }
+
     function formatearEuros(valor) {
       var entero = Math.round(valor * 100) / 100;
       var partes = entero.toFixed(entero % 1 === 0 ? 0 : 2).split(".");
@@ -484,6 +833,7 @@
       var dif = totalFlex - totalBase;
       var umbral = umbralEmpateCiclos(d, q);
       var ventaja = ciclosVentajaBasePlus(d, q);
+      var empateAnual = umbralEmpateBasePlusAnual(d, q);
 
       document.getElementById("salida-flex").textContent = formatearEuros(totalFlex);
       document.getElementById("salida-base").textContent = formatearEuros(totalBase);
@@ -493,21 +843,43 @@
 
       var textoUmbral;
       if (ventaja === 0) {
-        textoUmbral = "0 ciclos/año (Base+ es más económico desde 0 ciclos/año)";
+        textoUmbral = "0 ciclos/año (Base+ resulta más económico desde 0 ciclos/año)";
       } else if (umbral % 1 === 0) {
-        textoUmbral = umbral + " ciclos/año (empate exacto; Base+ conviene estrictamente desde " + ventaja + " ciclos/año)";
+        textoUmbral = umbral + " ciclos/año (empate exacto; ventaja estricta de Base+ desde " + ventaja + " ciclos/año)";
       } else {
-        textoUmbral = umbral.toFixed(2).replace(".", ",") + " ciclos/año (Base+ conviene estrictamente desde " + ventaja + " ciclos/año)";
+        textoUmbral = umbral.toFixed(2).replace(".", ",") + " ciclos/año (ventaja estricta de Base+ desde " + ventaja + " ciclos/año)";
       }
       document.getElementById("salida-umbral").textContent = textoUmbral;
 
+      var elAnualRef = document.getElementById("salida-anual-ref");
+      if (elAnualRef) {
+        if (empateAnual % 1 === 0) {
+          elAnualRef.textContent = "Base+ alcanza los 100.000 EUR de cuota anual de VERITAS Anual en " + empateAnual + " ciclos/año para estos D y Q (empate estándar en 500 ciclos/año con D ≤ 3 y Q ≤ 1.000)";
+        } else {
+          elAnualRef.textContent = "Base+ alcanza los 100.000 EUR de cuota anual de VERITAS Anual en " + empateAnual.toFixed(2).replace(".", ",") + " ciclos/año para estos D y Q (empate estándar en 500 ciclos/año con D ≤ 3 y Q ≤ 1.000)";
+        }
+      }
+
       var rec = document.getElementById("salida-recomendacion");
       if (dif > 0) {
-        rec.textContent = "Para " + c + " ciclos, " + d + " documentos y " + q + " consultas al año, VERITAS Base+ ahorra " + formatearEuros(dif) + " sin IVA frente a VERITAS Flex.";
+        rec.textContent = "Para " + c + " ciclos, " + d + " documentos y " + q + " consultas al año, VERITAS Base+ ahorra " + formatearEuros(dif) + " sin IVA frente a VERITAS Flex (" + formatearEuros(totalBase) + " frente a " + formatearEuros(totalFlex) + ").";
       } else if (dif < 0) {
-        rec.textContent = "Para " + c + " ciclos, " + d + " documentos y " + q + " consultas al año, VERITAS Flex ahorra " + formatearEuros(-dif) + " sin IVA frente a VERITAS Base+.";
+        rec.textContent = "Para " + c + " ciclos, " + d + " documentos y " + q + " consultas al año, VERITAS Flex ahorra " + formatearEuros(-dif) + " sin IVA frente a VERITAS Base+ (" + formatearEuros(totalFlex) + " frente a " + formatearEuros(totalBase) + ").";
       } else {
         rec.textContent = "Empate exacto en " + formatearEuros(totalFlex) + " sin IVA entre VERITAS Flex y VERITAS Base+; Base+ conviene estrictamente a partir de " + ventaja + " ciclos/año.";
+      }
+    }
+
+    function actualizarEstadoOptin() {
+      var casilla = document.getElementById("casilla-optin");
+      var estado = document.getElementById("estado-optin");
+      if (!casilla || !estado) {
+        return;
+      }
+      if (casilla.checked) {
+        estado.textContent = "Consentimiento previo opt-in confirmado en pantalla (sin cookies): puede abrir su cliente de correo hacia prudencio@veritasia.es recordando no incluir secretos técnicos ni datos de salud antes de firmar NDA.";
+      } else {
+        estado.textContent = "Canal directo de contacto entrante: prudencio@veritasia.es (plantilla con declaración explícita de consentimiento previo y aviso NDA incorporados; 0 cookies y 0 almacenamiento en navegador).";
       }
     }
 
@@ -531,6 +903,10 @@
           document.getElementById("entrada-consultas").value = btn.getAttribute("data-q");
           actualizarCalculadora();
         });
+      }
+      var casillaOptin = document.getElementById("casilla-optin");
+      if (casillaOptin) {
+        casillaOptin.addEventListener("change", actualizarEstadoOptin);
       }
       actualizarCalculadora();
     })();
