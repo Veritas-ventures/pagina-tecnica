@@ -1,0 +1,94 @@
+{
+  "ficha": "Casos demostrativos reproducibles · Referencias científicas primarias y normativas verificables",
+  "titular": {
+    "denominacion_social": "VERITAS COMPUTING VENTURES, S.L.",
+    "nif": "B88681226",
+    "domicilio_social": "Grupo Unbe-Mendi, n.º 70, 1.º, 48111 Laukiz (Bizkaia)",
+    "correo_corporativo": "info@veritasia.es",
+    "url_pagina_tecnica": "https://tech.veritasia.es/",
+    "url_portal_corporativo": "https://www.veritasia.es"
+  },
+  "demarcacion_metodologica_y_regulatoria": "Los tres casos recogidos en esta ficha abierta son demostraciones metodológicas reproducibles fundamentadas exclusivamente en literatura científica primaria de acceso abierto y normativa oficial de la Unión Europea. No corresponden a encargos comerciales de terceros en VERITAS COMPUTING VENTURES, S.L. y no constituyen consejo médico, ensayo bajo Buenas Prácticas de Laboratorio (BPL) ni promoción directa o indirecta de medicamentos no autorizados (artículos 1.4.d y 2.1 del Real Decreto 1416/1994).",
+  "casos_demostrativos": [
+    {
+      "id": "caso-1-retrosintesis-coste-disponibilidad",
+      "numero": 1,
+      "titulo": "Retrosíntesis química acoplada a disponibilidad y coste de reactivos",
+      "ambito": "Química médica, biotecnología y síntesis orgánica preexperimental in silico",
+      "metricas_verificadas": [
+        "Reducción del 71 % en coste de síntesis interna (mano de obra y consumibles incluidos) frente a compra directa de catálogo.",
+        "Hasta 2,5x más compuestos accesibles con igual presupuesto mediante elaboración de fragmentos dirigida por síntesis."
+      ],
+      "demarcacion": "Priorización in silico previa a laboratorio húmedo, circunscrita a viabilidad sintética y eficiencia presupuestaria de reactivos.",
+      "referencias": [
+        {
+          "tipo": "literatura_primaria_revisada",
+          "cita": "Fieseler, K. K., Winokan, M., Morrone, J. A., Deane, C. M., von Delft, F., & Thompson, W. (2026). 'Syndirella: synthesis-directed fragment elaboration enables extensive and cost-effective binding site exploration beyond catalog compounds'. Chemical Science, 17(41), 20118-20139.",
+          "doi": "10.1039/d6sc02032a",
+          "url": "https://doi.org/10.1039/d6sc02032a",
+          "licencia": "CC BY 3.0"
+        }
+      ]
+    },
+    {
+      "id": "caso-2-dmta-incertidumbre-calibrada",
+      "numero": 2,
+      "titulo": "Priorización iterativa DMTA con incertidumbre calibrada",
+      "ambito": "Descubrimiento molecular en ciclos cerrados diseño-síntesis-ensayo-análisis (DMTA)",
+      "metricas_verificadas": [
+        "Subida del 48,6 % al 88,6 % en proporción de ensayos bioquímicos de alta confianza entre ronda 1 y ronda 2 en bucle cerrado (36 compuestos evaluados experimentalmente).",
+        "Predicción multimodal de selectividad molecular acoplada a cuantificación explícita de incertidumbre calibrada.",
+        "Partición estricta de datos y evaluación única del conjunto independiente hold-out conforme al documento de reflexión de la EMA."
+      ],
+      "demarcacion": "Priorización computacional preexperimental no clínica; impide sobreajuste y contaminación del conjunto de evaluación independiente.",
+      "referencias": [
+        {
+          "tipo": "literatura_primaria_revisada",
+          "cita": "Born, J., Baldassari, C., Grabocka, D., Cardinale, A., Schilter, O., Castrogiovanni, A., Leonov, A., Skogh, F., Singh, J., Xiong, Y., Evans, J., Fleming, T., Laino, T., & Manica, M. (2026). 'Toward full-cycle automation of closed-loop molecular discovery - a case study on JAK targets'. Digital Discovery (RSC).",
+          "doi": "10.1039/d6dd00404k",
+          "url": "https://doi.org/10.1039/d6dd00404k"
+        },
+        {
+          "tipo": "literatura_primaria_revisada",
+          "cita": "Kim, J. H., Kim, G. H., Park, H. J., & Choi, J. (2026). 'CUE: A Chemical Uncertainty-Aware Embedding Framework for Multimodal Drug Selectivity Prediction'. Journal of Chemical Information and Modeling, 66(19), 12402-12416.",
+          "doi": "10.1021/acs.jcim.6c01761",
+          "url": "https://doi.org/10.1021/acs.jcim.6c01761",
+          "licencia": "CC BY 4.0"
+        },
+        {
+          "tipo": "guia_regulatoria_europea",
+          "referencia_oficial": "EMA/CHMP/CVMP/83833/2023",
+          "fecha": "9 septiembre 2024",
+          "cita": "European Medicines Agency — EMA/CHMP/CVMP/83833/2023 (9 septiembre 2024). 'Reflection paper on the use of Artificial Intelligence (AI) in the medicinal product lifecycle'.",
+          "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/reflection-paper-use-artificial-intelligence-ai-medicinal-product-lifecycle_en.pdf"
+        }
+      ]
+    },
+    {
+      "id": "caso-3-reach-anexo-xi-read-across-qsar",
+      "numero": 3,
+      "titulo": "Read-across y modelos (Q)SAR bajo Anexo XI de REACH",
+      "ambito": "Estructuración documental toxicológica y fisicoquímica regulatoria en la Unión Europea",
+      "metricas_verificadas": [
+        "Verificación estructurada de las 3 condiciones acumulativas de agrupación de sustancias y extrapolación read-across (Anexo XI, epígrafe 1.5).",
+        "Verificación estructurada de las 4 condiciones acumulativas de admisibilidad de modelos (Q)SAR (Anexo XI, epígrafe 1.3).",
+        "0 registros clínicos/genéticos personales identificables."
+      ],
+      "demarcacion": "La responsabilidad regulatoria última ante ECHA o autoridad competente recae íntegramente en el promotor o solicitante de registro.",
+      "referencias": [
+        {
+          "tipo": "normativa_union_europea",
+          "referencia_oficial": "Reglamento (CE) n.º 1907/2006 (REACH)",
+          "cita": "Reglamento (CE) n.º 1907/2006 del Parlamento Europeo y del Consejo, relativo al registro, la evaluación, la autorización y la restricción de las sustancias y mezclas químicas (REACH), Anexo XI.",
+          "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj"
+        },
+        {
+          "tipo": "normativa_union_europea",
+          "referencia_oficial": "Reglamento (UE) 2021/979 de la Comisión (17 junio 2021, DOUE L 216/121)",
+          "cita": "Reglamento (UE) 2021/979 de la Comisión, de 17 de junio de 2021 (DOUE L 216/121), por el que se modifican los anexos VII a XI del Reglamento (CE) n.º 1907/2006 (REACH).",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32021R0979"
+        }
+      ]
+    }
+  ]
+}
