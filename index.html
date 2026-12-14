@@ -151,6 +151,21 @@
     .boton-cta-barra:focus {
       background: #FFFFFF;
     }
+    .boton-contratar-barra {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #0E1A30;
+      background: #FAF6EC;
+      text-decoration: none;
+      padding: 0.44rem 0.92rem;
+      border-radius: 4px;
+      border: 1px solid #DEC996;
+    }
+    .boton-contratar-barra:hover,
+    .boton-contratar-barra:focus {
+      background: #FFFFFF;
+      border-color: #FFFFFF;
+    }
     /* Cabecera comercial Hero */
     .hero-comercial {
       background: linear-gradient(155deg, #0E1A30 0%, #122138 100%);
@@ -215,6 +230,17 @@
     .boton-primario-claro:hover,
     .boton-primario-claro:focus {
       background: #F4F6F5;
+    }
+    .boton-destacado-contratar {
+      background: #FAF6EC;
+      color: #0E1A30;
+      border: 2px solid #DEC996;
+      box-shadow: 0 2px 8px rgba(14, 26, 48, 0.22);
+    }
+    .boton-destacado-contratar:hover,
+    .boton-destacado-contratar:focus {
+      background: #FFFFFF;
+      border-color: #FFFFFF;
     }
     .boton-contorno-claro {
       display: inline-block;
@@ -444,6 +470,21 @@
     }
     .ficha li {
       margin-bottom: 0.42rem;
+    }
+    .cta-ficha {
+      margin-top: auto;
+      padding-top: 1.05rem;
+    }
+    .cta-ficha a {
+      width: 100%;
+      text-align: center;
+    }
+    .acciones-seccion {
+      margin-top: 1.15rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
     }
     .guia-eleccion {
       margin-top: 1.65rem;
@@ -767,6 +808,11 @@
       padding: 1.3rem;
       background: var(--marfil-editorial);
     }
+    .bloque-contratacion-b2b {
+      margin-top: 1.2rem;
+      border-left: 4px solid var(--marino-profundo);
+      background: #FAFBFD;
+    }
     .fila-check {
       display: flex;
       align-items: flex-start;
@@ -896,6 +942,7 @@
       <div class="nav-acciones">
         <a class="enlace-retorno-barra" href="https://www.veritasia.es">← veritasia.es</a>
         <a class="boton-cta-barra" href="https://www.veritasia.es/contacto.html">Solicitar contacto</a>
+        <a class="boton-contratar-barra" href="https://www.veritasia.es/contratacion.html">Contratar</a>
       </div>
     </div>
   </div>
@@ -915,6 +962,7 @@
         <em>in silico</em> y estructuración regulatoria bajo confinamiento documental estricto y cero reentrenamiento externo.
       </p>
       <div class="acciones-hero">
+        <a class="boton-primario-claro boton-destacado-contratar" href="https://www.veritasia.es/contratacion.html">Contratar servicios VERITAS</a>
         <a class="boton-primario-claro" href="https://www.veritasia.es/contacto.html">Iniciar consulta en veritasia.es</a>
         <a class="boton-contorno-claro" href="#calculadora">Simular tarifas Flex / Base+</a>
         <a class="boton-contorno-claro" href="#casos">Explorar casos con DOI y normativa UE</a>
@@ -1032,6 +1080,9 @@
             <li><strong>Sprint Flex A (1.900 EUR):</strong> 3 ciclos + 1 documento + 15 consultas (sin renovación automática).</li>
             <li><strong>Sprint Flex B (2.500 EUR):</strong> 5 ciclos + 1 documento + 25 consultas (sin renovación automática).</li>
           </ul>
+          <div class="cta-ficha">
+            <a class="boton-secundario" href="https://www.veritasia.es/contratacion.html#plataforma-in-silico">Contratar VERITAS Flex</a>
+          </div>
         </article>
 
         <article class="ficha ficha-destacada">
@@ -1045,6 +1096,9 @@
             <li>Exceso de documentos: <strong>600 EUR/documento</strong> (<strong>-40 %</strong>).</li>
             <li>Exceso de consultas: <strong>10 EUR/consulta</strong> (<strong>-50 %</strong>).</li>
           </ul>
+          <div class="cta-ficha">
+            <a class="boton-oscuro" href="https://www.veritasia.es/contratacion.html#plataforma-in-silico">Contratar VERITAS Base+</a>
+          </div>
         </article>
 
         <article class="ficha">
@@ -1058,6 +1112,9 @@
             <li>Hasta 200 ciclos: <strong>95.000 EUR</strong>.</li>
             <li><strong>Umbral de éxito por escrito:</strong> el umbral de éxito se fija por escrito antes de empezar: <strong>0 EUR si el primer proyecto no alcanza el umbral pactado por escrito antes de empezar</strong> y <strong>+20 % cuando el laboratorio confirma el resultado</strong>.</li>
           </ul>
+          <div class="cta-ficha">
+            <a class="boton-secundario" href="https://www.veritasia.es/contratacion.html#plataforma-in-silico">Contratar VERITAS Proyecto</a>
+          </div>
         </article>
 
         <article class="ficha">
@@ -1069,6 +1126,9 @@
             <li>Exceso adicional sobre bolsa incluida: <strong>95 EUR/ciclo</strong>.</li>
             <li>Ideal para programas de uso intensivo superior a <strong>500 ciclos/año</strong>.</li>
           </ul>
+          <div class="cta-ficha">
+            <a class="boton-secundario" href="https://www.veritasia.es/contratacion.html#plataforma-in-silico">Contratar VERITAS Anual</a>
+          </div>
         </article>
       </div>
 
@@ -1188,6 +1248,9 @@
         <strong>el consumo de tokens se factura aparte a mes vencido</strong>. Todos los importes de plataforma, proyectos y
         servicios piloto de VERITAS Mundo Real se expresan sin IVA (aplicando el tipo legal o régimen intracomunitario VIES que corresponda).
       </p>
+      <div class="acciones-seccion">
+        <a class="boton-oscuro" href="https://www.veritasia.es/contratacion.html#mundo-real">Contratar VERITAS Mundo Real</a>
+      </div>
     </section>
 
     <section id="calculadora" aria-labelledby="titulo-calculadora">
@@ -1299,6 +1362,9 @@
 
       <div id="salida-recomendacion" class="resultado-calc" aria-live="polite">
         Para 100 ciclos, 3 documentos y 1.000 consultas al año, VERITAS Base+ ahorra 3.000 EUR sin IVA frente a VERITAS Flex (40.000 EUR frente a 43.000 EUR).
+      </div>
+      <div class="acciones-seccion">
+        <a class="boton-oscuro" href="https://www.veritasia.es/contratacion.html#solicitud">Formalizar contratación B2B</a>
       </div>
     </section>
 
@@ -1548,6 +1614,20 @@
           </p>
         </div>
       </div>
+
+      <div class="bloque-via bloque-contratacion-b2b">
+        <h3>Vía 3 · Formalización directa de contratación B2B</h3>
+        <p>
+          Si su organización ya ha seleccionado modalidad de plataforma <em>in silico</em>, proyecto llave en mano o servicio
+          piloto de VERITAS Mundo Real, puede iniciar directamente la solicitud formal de contratación B2B y acuerdo previo de
+          confidencialidad (NDA):
+        </p>
+        <div class="acciones-seccion">
+          <a class="boton-oscuro" href="https://www.veritasia.es/contratacion.html#solicitud">
+            Formalizar contratación B2B en veritasia.es/contratacion.html
+          </a>
+        </div>
+      </div>
     </section>
 
     <section id="aviso-legal-privacidad" aria-labelledby="titulo-aviso-legal">
@@ -1628,6 +1708,7 @@
           <p class="pie-titulo">Portal corporativo y recursos</p>
           <ul class="lista-enlaces-pie">
             <li><a href="https://www.veritasia.es">Web principal · www.veritasia.es</a></li>
+            <li><a href="https://www.veritasia.es/contratacion.html">Contratación B2B · veritasia.es/contratacion.html</a></li>
             <li><a href="https://www.veritasia.es/contacto.html">Formulario de contacto · veritasia.es/contacto.html</a></li>
             <li><a href="https://www.veritasia.es/aviso-legal.html">Aviso legal corporativo · veritasia.es/aviso-legal.html</a></li>
             <li><a href="referencias-casos.json" download="referencias-casos.json">Ficha abierta JSON · referencias-casos.json</a></li>
