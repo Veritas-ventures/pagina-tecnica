@@ -346,6 +346,64 @@
       max-width: 85ch;
       margin: 0 0 1.35rem 0;
     }
+    /* Sección destacada de vídeo de presentación (primera parte, HTML5 nativo) */
+    .seccion-video-destacada {
+      border: 2px solid var(--marino-profundo);
+      border-top: 4px solid var(--acento-oro);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAFBFD 100%);
+    }
+    .cabecera-video {
+      text-align: center;
+      max-width: 76ch;
+      margin: 0 auto 1.35rem auto;
+    }
+    .cabecera-video h2 {
+      border-bottom: none;
+      padding-bottom: 0.25rem;
+      margin-bottom: 0.45rem;
+    }
+    .cabecera-video .intro-seccion {
+      margin: 0 auto;
+    }
+    .marco-video-presentacion {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      background: #0E1A30;
+      border: 1px solid var(--marino-profundo);
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(14, 26, 48, 0.14);
+    }
+    .reproductor-video-presentacion {
+      display: block;
+      width: 100%;
+      max-width: 960px;
+      height: auto;
+      margin: 0 auto;
+      background-color: #0E1A30;
+    }
+    .aviso-ia-video {
+      max-width: 960px;
+      margin: 1.05rem auto 0 auto;
+      background: var(--acento-oro-claro);
+      border: 1px solid var(--acento-oro-borde);
+      border-left: 4px solid var(--acento-oro);
+      color: var(--marino-profundo);
+      padding: 0.88rem 1.1rem;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+    .acciones-video {
+      max-width: 960px;
+      margin: 1.2rem auto 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.85rem;
+    }
     /* Ciclo sellado en 5 pasos */
     .pasos-ciclo {
       display: grid;
@@ -930,6 +988,7 @@
         <span class="distintivo-subdominio">Documentación técnica</span>
       </div>
       <nav class="nav-principal" aria-label="Secciones de la página técnica">
+        <a href="#video-presentacion">Video</a>
         <a href="#ciclo">Ciclo sellado</a>
         <a href="#productos">Tarifas</a>
         <a href="#mundo-real">Mundo Real</a>
@@ -1000,6 +1059,36 @@
   </header>
 
   <main class="contenedor">
+    <section id="video-presentacion" aria-labelledby="titulo-video" class="seccion-video-destacada">
+      <div class="cabecera-video">
+        <span class="antetitulo-seccion">Presentación audiovisual</span>
+        <h2 id="titulo-video">VERITAS en 70 segundos</h2>
+        <p class="intro-seccion">
+          Síntesis visual del ciclo neuro-simbólico de descubrimiento científico verificable, trazabilidad documental
+          fuente por fuente y garantías operativas para equipos de I+D.
+        </p>
+      </div>
+
+      <div class="marco-video-presentacion">
+        <video controls preload="metadata" playsinline class="reproductor-video-presentacion">
+          <source src="https://www.veritasia.es/media/veritas-presentacion.mp4" type="video/mp4">
+          Su navegador no admite la reproducción nativa de vídeo HTML5. Puede
+          <a href="https://www.veritasia.es/media/veritas-presentacion.mp4">reproducir o descargar directamente el vídeo de presentación de VERITAS (MP4)</a>.
+        </video>
+      </div>
+
+      <div class="aviso-ia-video" role="note" aria-label="Aviso explícito de contenido generado con IA conforme al artículo 50 del Reglamento UE 2024/1689">
+        <strong>Aviso explícito de transparencia de IA (art. 50 del Reglamento (UE) 2024/1689):</strong>
+        El vídeo, imagen y voz de esta presentación han sido generados con IA conforme al art. 50 del Reglamento (UE) 2024/1689,
+        bajo supervisión y revisión humana de VERITAS COMPUTING VENTURES, S.L., con fines exclusivamente informativos.
+      </div>
+
+      <div class="acciones-video">
+        <a class="boton-oscuro" href="https://www.veritasia.es/contratacion.html">Contratar servicios VERITAS</a>
+        <a class="boton-secundario" href="#casos">Explorar casos demostrativos</a>
+      </div>
+    </section>
+
     <section id="ciclo" aria-labelledby="titulo-ciclo">
       <span class="antetitulo-seccion">Metodología operativa</span>
       <h2 id="titulo-ciclo">Cómo funciona un ciclo completo sellado</h2>
@@ -1725,7 +1814,7 @@
         </div>
       </div>
       <div class="pie-inferior">
-        <span>URL canónica: <a href="https://tech.veritasia.es/">https://tech.veritasia.es/</a> · 0 cookies · 0 rastreadores · 0 recursos externos</span>
+        <span>URL canónica: <a href="https://tech.veritasia.es/">https://tech.veritasia.es/</a> · 0 cookies · 0 rastreadores · 0 recursos externos de terceros</span>
         <span>Todos los importes expresados sin IVA · Legislación española · Tribunales de Bilbao</span>
       </div>
     </div>
