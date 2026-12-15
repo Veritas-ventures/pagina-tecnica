@@ -2042,5 +2042,39 @@
       actualizarCalculadora();
     })();
   </script>
+  <script>
+    (function () {
+      try {
+        if (typeof location === "undefined" || typeof document === "undefined") {
+          return;
+        }
+        var endpoint = "https://www.veritasia.es/contar.php";
+        var q = typeof URLSearchParams === "function" ? new URLSearchParams(location.search || "") : null;
+        var utm_source = (q && q.get("utm_source")) || "";
+        var utm_medium = (q && q.get("utm_medium")) || "";
+        var utm_campaign = (q && q.get("utm_campaign")) || "";
+        var datos = JSON.stringify({
+          site: "tech.veritasia.es",
+          page: location.pathname || "/",
+          ref: document.referrer || "",
+          utm_source: utm_source,
+          utm_medium: utm_medium,
+          utm_campaign: utm_campaign
+        });
+        if (typeof navigator !== "undefined" && typeof navigator.sendBeacon === "function" && navigator.sendBeacon(endpoint, datos)) {
+          return;
+        }
+        if (typeof fetch === "function") {
+          fetch(endpoint, {
+            method: "POST",
+            mode: "cors",
+            credentials: "omit",
+            keepalive: true,
+            body: datos
+          }).catch(function () {});
+        }
+      } catch (_e) {}
+    })();
+  </script>
 </body>
 </html>
